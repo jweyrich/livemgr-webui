@@ -48,4 +48,4 @@ django-debug-toolbar==6.1.0
 # Django 5.2 requires sqlparse >= 0.3.1, and debug-toolbar 6.1 >= 0.2. 0.6.0
 # fixes denial-of-service issues in parsing and formatting (CVE-2026-59893,
 # CVE-2026-54284 and others), and requires Python 3.10.
-sqlparse==0.6.0
+sqlparse==0.6.1
